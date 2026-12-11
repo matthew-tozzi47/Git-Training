@@ -6,14 +6,6 @@ date: "December 10, 2026"
 
 ## 1. Squashing
 
-1. Select the branch `exercise/squash`
-
-2. Squash the latest commit into the one below
-
-3. Review the combined commit message, which includes the messages from both commits.
-
-4. Squash all commits of this branch into a single one
-
 ## 2. Fixup
 
 1. Select the branch `exercise/fixup`
